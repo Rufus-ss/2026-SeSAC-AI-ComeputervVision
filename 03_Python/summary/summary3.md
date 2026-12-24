@@ -18,7 +18,7 @@
             > 주의
             - remove vs pop
                 > remove: 그냥 그 값이 빠짐
-                > pop: 원본에는 그대로 다 있음
+                > pop: 원본에서 지워짐
                     - 예. a = [1, 2, 3, 4], b = a.pop() => [1 ,2, 3]. 맨 뒤에 값을 꺼내며 삭제 
             - sort vs sorted 
                 > sort: 원본을 정렬
